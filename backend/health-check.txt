@@ -1,0 +1,1 @@
+status 200 {"status":"ok","ai_provider":"gemini","vector_store":"memory","embeddings":"hash-fallback"}

@@ -1,0 +1,30 @@
+PASS [201] register
+PASS [200] auth/me
+PASS [200] users/onboarding
+PASS [200] dashboard
+PASS [200] users/subjects
+PASS [201] quiz generate
+PASS [200] quiz submit
+PASS [200] quiz get (with answers)
+PASS [200] flashcards from mistakes
+PASS [200] flashcard review
+PASS [200] flashcards due
+PASS [201] plan generate
+PASS [200] task complete
+PASS [200] planner list
+PASS [200] planner active
+PASS [201] timer session
+PASS [200] progress
+PASS [200] weak-topics
+PASS [200] achievements
+PASS [200] challenge today
+PASS [201] tutor conversation create
+PASS [200] tutor chat
+PASS [200] tutor history
+PASS [200] global search
+PASS [200] notifications
+PASS [200] notifications unread
+PASS [200] settings
+PASS [200] coding analyze
+PASS [200] voice status
+PASS [201] exam generate

@@ -1,0 +1,6 @@
+backend
+.\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+Frontend:
+cd "C:\vscode my programs\Genai\Ai Study assistant\frontend"
+npm install
+npm run dev

@@ -1,0 +1,5 @@
+# Optional upgrades for higher-quality RAG.
+# Install only if you want real neural embeddings + persistent vector search:
+#   pip install -r requirements-optional.txt
+sentence-transformers>=3.0.0
+chromadb>=0.5.0
